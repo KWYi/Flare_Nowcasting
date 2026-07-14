@@ -1,8 +1,15 @@
 {
-    "prediction": 2.004830455177275e-06,
-    "total_uncertainty": 0.29829877614974976,
+    "flare_detection_time": "2026-12-12T00:22:00+00:00",
+    "flare_start_time": "2026-12-12T00:15:00+00:00",
+    "prediction_time": "2026-12-12T00:35:00+00:00",
+    "prediction_reference": "flare_detection_time",
+    "minutes_after_detection": 13,
+    "minutes_after_onset": 20,
+    "state": "EVENT_RISE",
+    "prediction": 1.0175602513805788e-05,
+    "total_uncertainty": 0.2867854300103727,
     "prediction_interval": {
-        "lower": 5.075514802637865e-07,
-        "upper": 7.9190886250935e-06
+        "lower": 2.716372179791005e-06,
+        "upper": 3.811807796048668e-05
     }
 }
