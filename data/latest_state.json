@@ -1,12 +1,18 @@
 {
-    "save_time": "2026-07-14T15:17:00+00:00",
-    "flare_state": "none",
-    "start_time": "none",
-    "start_flux": "none",
-    "peak_time": "none",
-    "peak_flux": "none",
-    "estimated_end_flux": "none",
-    "end_time": "none",
-    "end_flux": "none",
-    "after_onset": "none"
+    "schema_version": 2,
+    "save_time": "2026-12-26T16:20:00+00:00",
+    "state": "MONITORING",
+    "flare_state": "MONITORING",
+    "event_active": false,
+    "flare_detection_time": "2026-12-26T15:35:00+00:00",
+    "start_time": "2026-12-26T15:28:00+00:00",
+    "start_flux": 9.149645165962283e-07,
+    "peak_time": "2026-12-26T15:36:00+00:00",
+    "peak_flux": 1.7089240600398625e-06,
+    "end_time": "2026-12-26T15:49:00+00:00",
+    "end_flux": 1.3078231404506369e-06,
+    "minutes_after_onset": 22,
+    "minutes_after_detection": 15,
+    "after_onset": 22,
+    "after_detection": 15
 }
