@@ -1,0 +1,15 @@
+{
+    "schema_version": 2,
+    "save_time": "2026-12-19T16:13:00+00:00",
+    "prev_status": "MONITORING",
+    "background": -999.0,
+    "algorithm_start_time": "2026-12-18T12:11:00+00:00",
+    "algorithm_start_flux": 1.513918448381446e-07,
+    "peak_time": "2026-12-18T12:19:00+00:00",
+    "peak_flux": 5.783292635896942e-07,
+    "mins_since_peak": 3,
+    "integrated_flux": 0.00032340740091285625,
+    "sequential_flare_num": 0,
+    "prev_flare_ended": true,
+    "time_of_prev_peak": "2026-12-18T12:22:00+00:00"
+}
